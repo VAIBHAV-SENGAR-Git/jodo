@@ -1,4 +1,4 @@
-# 🧮 Jodo - Calculator
+# 🧮 Custom Calculator
 
 **Jodo** is a simple and responsive calculator application built using **HTML, CSS, and JavaScript**. It provides a clean interface for performing basic arithmetic operations quickly and efficiently.
 

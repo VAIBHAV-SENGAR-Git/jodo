@@ -51,4 +51,4 @@
 
 ## 📜 License
 
-This project was created for educational and learning purposes.
+This project was created for educational purposes and have shared by Sengar Industries & Production
